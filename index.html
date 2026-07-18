@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atul Sharma — Graphic & Motion Designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Signature: scroll progress scrubber, like a video editor's timeline -->
+<div class="scrub-track">
+  <div class="scrub-fill" id="scrubFill"></div>
+</div>
+
+<!-- Cursor spotlight glow -->
+<div class="spotlight" id="spotlight"></div>
+
+<header class="nav">
+  <a href="#top" class="nav-logo">AS<span class="dot">.</span></a>
+  <nav class="nav-links">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#work">Work</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a href="#contact" class="nav-cta">Let's talk</a>
+  <button class="nav-burger" id="navBurger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#work">Work</a>
+  <a href="#education">Education</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-grid" aria-hidden="true"></div>
+
+    <div class="hero-frame-label">
+      <span class="rec-dot"></span> AVAILABLE FOR WORK — GORAKHPUR, UP
+    </div>
+
+    <h1 class="hero-title">
+      <span class="reveal-line">Atul Sharma</span>
+    </h1>
+
+    <p class="hero-role">
+      <span class="role-word" id="roleWord">Graphic Designer</span>
+    </p>
+
+    <p class="hero-desc reveal-fade">
+      I design, cut and compose — turning raw footage and blank canvases into
+      brands, motion pieces and interfaces that hold attention. Currently
+      sharpening craft through the DGWA program at MAAC Gorakhpur.
+    </p>
+
+    <div class="hero-visual reveal-fade" aria-hidden="true">
+      <img src="https://picsum.photos/seed/hero-visual/700/900" alt="">
+    </div>
+
+    <div class="hero-actions reveal-fade">
+      <a href="#work" class="btn btn-primary">See the work</a>
+      <a href="#contact" class="btn btn-ghost">Get in touch</a>
+    </div>
+
+    <div class="hero-stats reveal-fade">
+      <div class="stat">
+        <span class="stat-num">10+</span>
+        <span class="stat-label">Tools mastered</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">2</span>
+        <span class="stat-label">Awards won</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">2026</span>
+        <span class="stat-label">DGWA graduate</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about">
+    <p class="eyebrow">01 / About</p>
+    <div class="about-grid">
+      <h2 class="section-title">
+        Detail-obsessed designer who thinks in
+        <span class="highlight">frames, layers &amp; grids.</span>
+      </h2>
+      <div class="about-copy">
+        <p>
+          I'm a creative, detail-oriented designer pursuing a Diploma in
+          Graphics, Web &amp; Animation (DGWA) at MAAC Gorakhpur. My work spans
+          graphic design, motion graphics, video editing, web design and
+          interface design.
+        </p>
+        <p>
+          I like projects that move — literally. Whether it's a promo edit,
+          a UI prototype or a static poster, I care about how each piece feels
+          in motion and at rest.
+        </p>
+        <ul class="soft-skills">
+          <li>Teamwork</li>
+          <li>Time Management</li>
+          <li>Fast Learner</li>
+          <li>Creative Thinking</li>
+          <li>Attention to Detail</li>
+          <li>Adaptability</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section skills">
+    <p class="eyebrow">02 / Toolkit</p>
+    <h2 class="section-title">Software I design, compose and code with.</h2>
+
+    <div class="skills-grid">
+      <div class="skill-card"><span class="skill-tag tag-orange">Design</span><h3>Photoshop</h3></div>
+      <div class="skill-card"><span class="skill-tag tag-orange">Design</span><h3>Illustrator</h3></div>
+      <div class="skill-card"><span class="skill-tag tag-orange">Design</span><h3>InDesign</h3></div>
+       <div class="skill-card"><span class="skill-tag tag-orange">Design</span><h3>Coral Draw</h3></div>
+      <!-- <div class="skill-card"><span class="skill-tag tag-blue">Motion</span><h3>After Effects</h3></div>
+      <div class="skill-card"><span class="skill-tag tag-blue">Motion</span><h3>Premiere Pro</h3></div>
+      <div class="skill-card"><span class="skill-tag tag-blue">Motion</span><h3>Animate CC</h3></div>
+      <div class="skill-card"><span class="skill-tag tag-blue">Motion</span><h3>Toon Boom Harmony</h3></div>
+      <div class="skill-card"><span class="skill-tag tag-navy">Web</span><h3>HTML / CSS</h3></div>
+      <div class="skill-card"><span class="skill-tag tag-navy">Web</span><h3>Bootstrap</h3></div> -->
+    </div>
+
+    <div class="lang-bar">
+      <div class="lang-item">
+        <span>Hindi</span>
+        <div class="bar"><div class="fill" style="--w:100%"></div></div>
+      </div>
+      <div class="lang-item">
+        <span>English</span>
+        <div class="bar"><div class="fill" style="--w:65%"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section projects">
+    <p class="eyebrow">03 / Projects</p>
+    <h2 class="section-title">A closer look at my work.</h2>
+
+    <div class="projects-grid">
+      <article class="project-card">
+        <div class="project-thumb">
+          <img src="https://picsum.photos/seed/branding-project/600/400" alt="Branding project preview">
+          
+        </div>
+        <div class="project-content">
+          <h3>Branding Project</h3>
+          <p>Identity systems, visual direction and polished brand storytelling.</p>
+          <a href="#" class="project-link">See more <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-thumb">
+          <img src="https://picsum.photos/seed/social-project/600/400" alt="Social media project preview">
+         
+        </div>
+        <div class="project-content">
+          <h3>Social Media Design</h3>
+          <p>Scroll-stopping campaigns with refined motion and content rhythm.</p>
+          <a href="#" class="project-link">See more <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-thumb">
+          <img src="https://picsum.photos/seed/mockup-project/600/400" alt="Mockup showcase preview">
+         
+        </div>
+        <div class="project-content">
+          <h3>Mockup Showcase</h3>
+          <p>Packaging, presentation and product mockups built for impact.</p>
+          <a href="#" class="project-link">See more <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-thumb">
+          <img src="https://picsum.photos/seed/uiux-project/600/400" alt="UI/UX case study preview">
+          
+        </div>
+        <div class="project-content">
+          <h3>UI/UX Case Study</h3>
+          <p>Clean user flows, thoughtful systems and high-clarity interfaces.</p>
+          <a href="#" class="project-link">See more <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work" class="section work">
+    <p class="eyebrow">04 / Selected Work</p>
+    <h2 class="section-title">Projects &amp; achievements.</h2>
+
+    <div class="work-list">
+      <article class="work-item">
+        <div class="work-thumb">
+          <div class="play-btn">▶</div>
+        </div>
+        <div class="work-info">
+          <h3>MAAC Students Introduction Video</h3>
+          <p>
+            Collaborated with a team to create a promotional introduction
+            video for MAAC students — contributing to editing, motion
+            graphics, visual enhancements and final video production.
+          </p>
+          <div class="work-tags">
+            <span>Video Editing</span>
+            <span>Motion Graphics</span>
+            <span>Team Project</span>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="achievements">
+      <div class="achieve-card">
+        <div class="achieve-icon">🏅</div>
+        <div>
+          <h4>Best Performer Medal</h4>
+          <p>MAAC Gorakhpur</p>
+        </div>
+      </div>
+      <div class="achieve-card">
+        <div class="achieve-icon">✏️</div>
+        <div>
+          <h4>1st Position — Sketching Competition</h4>
+          <p>Certificate of Achievement</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section education">
+    <p class="eyebrow">05 / Education</p>
+    <h2 class="section-title">Timeline.</h2>
+
+    <div class="edu-timeline">
+      <div class="edu-item">
+        <div class="edu-dot"></div>
+        <div class="edu-content">
+          <span class="edu-year">Expected July 2026</span>
+          <h4>Diploma in Graphics, Web &amp; Animation (DGWA)</h4>
+          <p>MAAC Gorakhpur</p>
+        </div>
+      </div>
+      <div class="edu-item">
+        <div class="edu-dot"></div>
+        <div class="edu-content">
+          <span class="edu-year">2025</span>
+          <h4>Bachelor of Arts (B.A.)</h4>
+          <p>75%</p>
+        </div>
+      </div>
+      <div class="edu-item">
+        <div class="edu-dot"></div>
+        <div class="edu-content">
+          <span class="edu-year">2021</span>
+          <h4>Intermediate — UP Board</h4>
+          <p>77.66%</p>
+        </div>
+      </div>
+      <div class="edu-item">
+        <div class="edu-dot"></div>
+        <div class="edu-content">
+          <span class="edu-year">2019</span>
+          <h4>High School — UP Board</h4>
+          <p>79.16%</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <p class="eyebrow">06 / Contact</p>
+    <h2 class="section-title big">
+      Got a project in mind?<br>Let's <span class="highlight">build it together.</span>
+    </h2>
+
+    <div class="contact-grid">
+      <a href="mailto:atulsharma273158@gmail.com" class="contact-card">
+        <span class="contact-label">Email</span>
+        <span class="contact-value">atulsharma273158@gmail.com</span>
+      </a>
+      <a href="tel:+919305665532" class="contact-card">
+        <span class="contact-label">Phone</span>
+        <span class="contact-value">+91 93056 65532</span>
+      </a>
+      <div class="contact-card">
+        <span class="contact-label">Location</span>
+        <span class="contact-value">Campierganj, Gorakhpur, UP - 273158</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© 2026 Atul Sharma. Designed &amp; built with care.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
