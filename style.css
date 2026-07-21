@@ -480,6 +480,29 @@ img{ max-width:100%; display:block; }
   background:var(--surface);
   transition:transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease, background 0.25s ease;
 }
+.skill-meta{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  margin-top:18px;
+}
+.skill-icon{
+  width:46px;
+  height:46px;
+  display:grid;
+  place-items:center;
+  border-radius:14px;
+  background:rgba(255,255,255,0.06);
+  border:1px solid var(--border);
+  color:var(--orange);
+  font-family:var(--font-mono);
+  font-size:16px;
+  font-weight:700;
+  text-transform:uppercase;
+}
+.skill-card:hover .skill-icon{
+  background:rgba(255,255,255,0.1);
+}
 .skill-card:hover{
   transform:translateY(-5px);
   border-color:var(--border-strong);
@@ -539,6 +562,58 @@ img{ max-width:100%; display:block; }
 .fill.animate{ width:var(--w); }
 
 /* ============ PROJECTS ============ */
+.lightbox{
+  position:fixed;
+  inset:0;
+  z-index:1200;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:24px;
+  background:rgba(3, 6, 12, 0.86);
+  backdrop-filter:blur(10px);
+  opacity:0;
+  pointer-events:none;
+  transition:opacity 0.25s ease;
+}
+.lightbox.open{
+  opacity:1;
+  pointer-events:auto;
+}
+.lightbox-image{
+  max-width:min(92vw, 980px);
+  max-height:92vh;
+  width:auto;
+  height:auto;
+  object-fit:contain;
+  border-radius:18px;
+  border:1px solid var(--border);
+  box-shadow:0 24px 80px rgba(0, 0, 0, 0.55);
+}
+.lightbox-close{
+  position:absolute;
+  top:20px;
+  right:20px;
+  width:46px;
+  height:46px;
+  border-radius:50%;
+  border:1px solid var(--border);
+  background:rgba(10, 14, 26, 0.9);
+  color:var(--text);
+  font-size:24px;
+  line-height:1;
+  display:grid;
+  place-items:center;
+  cursor:pointer;
+  transition:background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+.lightbox-close:hover{
+  background:var(--surface-hover);
+  border-color:var(--border-strong);
+  color:var(--orange);
+}
+.project-thumb{ cursor:zoom-in; }
+.project-thumb img{ cursor:zoom-in; }
 .projects-grid{
   display:grid;
   grid-template-columns:repeat(2, 1fr);
@@ -559,7 +634,7 @@ img{ max-width:100%; display:block; }
   box-shadow:0 18px 36px rgba(0,0,0,0.32);
 }
 .project-thumb{
-  aspect-ratio:16/10;
+  aspect-ratio:1/1;      /* pehle 16/10 tha, ab square kar diya */
   border-radius:12px;
   background:linear-gradient(135deg, #1c2740 0%, #101827 55%, #2a1a10 130%);
   border:1px solid var(--border);
@@ -568,6 +643,12 @@ img{ max-width:100%; display:block; }
   justify-content:center;
   position:relative;
   overflow:hidden;
+}
+.project-thumb img{
+  width:100%;
+  height:100%;
+  object-fit:cover;      /* ab contain ki jagah cover use kar sakte ho */
+  transition:transform 0.35s ease;
 }
 .project-thumb::after{
   content:'';

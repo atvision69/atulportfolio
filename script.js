@@ -35,6 +35,56 @@ mobileMenu.querySelectorAll('a').forEach(link => {
   });
 });
 
+// ============ PROJECT LIGHTBOX ============
+const lightbox = document.getElementById('lightbox');
+const lightboxImage = document.getElementById('lightboxImage');
+const lightboxClose = document.getElementById('lightboxClose');
+
+function openLightbox(src, alt) {
+  if (!lightbox || !lightboxImage) return;
+  lightboxImage.src = src;
+  lightboxImage.alt = alt || '';
+  lightbox.classList.add('open');
+  lightbox.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeLightbox() {
+  if (!lightbox || !lightboxImage) return;
+  lightbox.classList.remove('open');
+  lightbox.setAttribute('aria-hidden', 'true');
+  lightboxImage.removeAttribute('src');
+  lightboxImage.alt = '';
+  document.body.style.overflow = '';
+}
+
+document.querySelectorAll('.project-thumb').forEach((thumb) => {
+  const img = thumb.querySelector('img');
+  if (!img) return;
+
+  thumb.addEventListener('click', () => {
+    openLightbox(img.currentSrc || img.src, img.alt);
+  });
+});
+
+if (lightboxClose) {
+  lightboxClose.addEventListener('click', closeLightbox);
+}
+
+if (lightbox) {
+  lightbox.addEventListener('click', (event) => {
+    if (event.target === lightbox) {
+      closeLightbox();
+    }
+  });
+}
+
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && lightbox && lightbox.classList.contains('open')) {
+    closeLightbox();
+  }
+});
+
 // ============ ROLE WORD ROTATION ============
 const roles = [
   'Graphic Designer',
